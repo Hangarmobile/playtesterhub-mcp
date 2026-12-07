@@ -2,7 +2,7 @@
 
 [![PlayTesterHub MCP connector](https://glama.ai/mcp/connectors/com.playtesterhub/playtesterhub/badges/score.svg)](https://glama.ai/mcp/connectors/com.playtesterhub/playtesterhub)
 
-Let your AI agent (Claude, ChatGPT, Cursor, Claude Code…) order and follow a Google Play closed test on 12 real Android phones. During the test you get a list of concrete fixes, and each update you ship is rechecked the next day: what you fixed, and what new problems appeared. Your agent can read all of it.
+Let your AI agent (Claude, ChatGPT, Cursor, Claude Code…) order and follow a Google Play closed test on 12 real Android phones. During the test you get lots of concrete fixes to make. Ship as many updates as you like: the testers install them and check the next day whether the previous tips were fixed, and flag any new problems. When needed, the team runs in-depth tests, down to accessibility (TalkBack). Your agent can read all of it.
 
 Address: `https://playtesterhub.com/api/mcp` ([details](playtesterhub/)). Hosted remote MCP server (Streamable HTTP) with OAuth or an API key: nothing to install. Your agent never pays on your behalf: orders return a payment link that a human opens.
 
